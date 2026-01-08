@@ -1,0 +1,144 @@
+/* === Navbar Container === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #111827, #1f2937);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 16px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease-in-out;
+  position: sticky;
+  top: 10px;
+  z-index: 1000;
+}
+
+/* === Left Section (Logo / Menu) === */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-left h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #61dafb;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* === Right Section (Account / Cart / etc.) === */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* === Nav Links (used inside Drawer or Horizontal Nav) === */
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar a {
+  color: #f9fafb;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Fancy underline hover effect */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 0%;
+  height: 2px;
+  background: #61dafb;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.navbar a:hover {
+  color: #61dafb;
+}
+
+.navbar a:hover::after {
+  width: 80%;
+}
+
+/* === Dropdown Selector (Login / Logout) === */
+.selector {
+  background: transparent;
+  border: 1px solid #61dafb;
+  color: #fff;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.selector:hover {
+  background: #61dafb;
+  color: #111;
+}
+
+.selector option {
+  background: #1f2937;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* === Mobile Responsive Styles === */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 20px;
+    justify-content: space-between;
+  }
+
+  .navbar ul {
+    display: none; /* Hidden, Drawer handles menu on mobile */
+  }
+
+  .nav-left h2 {
+    font-size: 1.2rem;
+  }
+
+  .selector {
+    font-size: 0.9rem;
+  }
+}
+
+/* === Smooth Drawer Integration === */
+.MuiDrawer-paper {
+  background: #111827 !important;
+  color: #fff !important;
+  padding-top: 20px;
+}
+
+.MuiListItem-root {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.MuiListItemText-primary {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.MuiListItem-root:hover {
+  background-color: rgba(97, 218, 251, 0.15) !important;
+}

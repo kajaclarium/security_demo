@@ -1,0 +1,119 @@
+.product-page {
+    display: flex;
+    gap: 3rem;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 2rem;
+    background: #fff;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+
+  .product-slider {
+    flex: 1;
+    max-width: 500px;
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  .product-img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+  
+
+  .product-details {
+    flex: 1;
+    max-width: 500px;
+    padding: 1rem;
+  }
+  
+  .product-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .product-subtitle {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+  
+  .product-rating {
+    color: #f5a623;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .product-rating span {
+    color: #555;
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+  }
+  
+  .product-price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #2e7d32;
+    margin: 1rem 0;
+  }
+  
+  .product-features {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+  }
+  
+  .product-features li {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  
+  .product-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  
+  .btn-primary {
+    background: #1976d2;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: #125ea5;
+  }
+  
+  .btn-secondary {
+    background: #2e7d32;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .btn-secondary:hover {
+    background: #1b5e20;
+  }
+  

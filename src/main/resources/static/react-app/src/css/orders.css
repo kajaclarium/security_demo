@@ -1,0 +1,23 @@
+.container{
+    width: 80%;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+.card{
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+h2{
+    color: #333;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+p{
+    color: #555;
+    margin: 4px 0;
+    font-size: 14px;
+}
